@@ -1,0 +1,452 @@
+
+/* MAIN COURSE PAGE */
+
+.course-content-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 28px 12px 40px;
+    color: #ffffff;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* COURSE BANNER */
+
+.course-banner {
+    position: relative;
+    width: 100%;
+    min-height: 235px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 15% 110%, rgba(112, 48, 220, 0.55), transparent 40%),
+        radial-gradient(ellipse at 85% 100%, rgba(120, 45, 220, 0.35), transparent 45%),
+        linear-gradient(110deg, #15102e, #0d1024 65%, #1b1039);
+
+    border: 1px solid rgba(126, 75, 255, 0.25);
+}
+
+/* Banner Background Decorations */
+
+.course-banner::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 180px;
+    bottom: -120px;
+    left: 15%;
+    background: #7136dc;
+    filter: blur(75px);
+    opacity: 0.35;
+}
+
+.course-banner::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 150px;
+    bottom: -100px;
+    right: 0;
+    background: #9638f5;
+    filter: blur(65px);
+    opacity: 0.3;
+}
+
+/* COURSE ICON */
+
+.course-banner-icon {
+    position: absolute;
+    left: 6%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 145px;
+    height: 145px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 22px;
+    background: linear-gradient(145deg, #30185d, #160d34);
+    border: 1px solid #8e4aff;
+
+    box-shadow:
+        0 0 20px rgba(137, 72, 255, 0.4),
+        inset 0 0 20px rgba(137, 72, 255, 0.2);
+
+    z-index: 2;
+}
+
+.course-banner-icon span {
+    font-size: 75px;
+}
+
+/* BANNER DIVIDER */
+
+.course-banner-divider {
+    position: absolute;
+    left: 22%;
+    height: 130px;
+    width: 1px;
+    background: linear-gradient(
+        transparent,
+        rgba(151, 91, 255, 0.8),
+        transparent
+    );
+    z-index: 2;
+}
+
+/* BANNER CONTENT */
+
+.course-banner-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.course-banner-content h1 {
+    font-size: clamp(30px, 3.4vw, 53px);
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 8px;
+    letter-spacing: -1px;
+}
+
+.course-banner-content h1 span {
+    background: linear-gradient(90deg, #a879ff, #c14aff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.course-banner-content p {
+    font-size: 17px;
+    color: #dedaf3;
+    margin: 0;
+}
+
+/* BANNER DECORATION */
+
+.banner-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 17px;
+}
+
+.banner-decoration span {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #9847e8);
+}
+
+.banner-decoration span:last-child {
+    background: linear-gradient(90deg, #9847e8, transparent);
+}
+
+.banner-decoration b {
+    color: #b45aff;
+    font-size: 27px;
+}
+
+/* CODE SYMBOL */
+
+.banner-code {
+    position: absolute;
+    right: 8%;
+    top: 48%;
+    transform: translateY(-50%);
+    color: #783ce3;
+    font-size: 65px;
+    font-weight: 800;
+    opacity: 0.85;
+    z-index: 1;
+}
+
+/* BACK BUTTON */
+
+.course-back-button {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    z-index: 3;
+
+    padding: 15px 23px;
+
+    background: linear-gradient(110deg, #7542ef, #a13fe6);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 14px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    box-shadow: 0 0 18px rgba(133, 64, 255, 0.3);
+}
+
+.course-back-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 22px rgba(133, 64, 255, 0.5);
+}
+
+/* LESSON SECTION */
+
+.lessons-section {
+    margin-top: 27px;
+}
+
+.lessons-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+
+    margin: 0 0 18px 15px;
+}
+
+.lessons-heading span {
+    width: 6px;
+    height: 32px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #a64bff, #7048f5);
+    box-shadow: 0 0 12px rgba(145, 70, 255, 0.5);
+}
+
+/* LESSON LIST */
+
+.lessons-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 15px;
+}
+
+/* LESSON CARD */
+
+.lesson-card {
+    min-height: 88px;
+    padding: 12px 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    background: linear-gradient(
+        110deg,
+        #111a30,
+        #101426
+    );
+
+    border: 1px solid rgba(139, 88, 255, 0.45);
+    border-radius: 18px;
+
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.lesson-card:hover {
+    transform: translateY(-3px);
+    border-color: #a15aff;
+    box-shadow: 0 5px 22px rgba(113, 62, 220, 0.2);
+}
+
+/* LESSON ICON */
+
+.lesson-icon {
+    width: 57px;
+    height: 57px;
+    min-width: 57px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+    background: linear-gradient(145deg, #602bb6, #48228f);
+
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* LESSON DETAILS */
+
+.lesson-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.lesson-info h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 7px;
+}
+
+.lesson-info p {
+    font-size: 15px;
+    color: #c1c8df;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* START LESSON BUTTON */
+
+.lesson-start-button {
+    min-width: 164px;
+    padding: 15px 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: linear-gradient(110deg, #7544ed, #a03fe6);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 14px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.lesson-start-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(144, 66, 255, 0.4);
+}
+
+/* LOADING AND EMPTY STATE */
+
+.course-loading,
+.no-lessons {
+    color: #c5b5ff;
+    padding: 25px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .course-banner-icon {
+        left: 3%;
+        width: 105px;
+        height: 105px;
+    }
+
+    .course-banner-icon span {
+        font-size: 55px;
+    }
+
+    .course-banner-divider {
+        left: 19%;
+    }
+
+    .banner-code {
+        display: none;
+    }
+
+    .course-banner-content {
+        margin-left: 100px;
+        margin-right: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .course-content-page {
+        padding: 15px 10px;
+    }
+
+    .course-banner {
+        min-height: 250px;
+        align-items: flex-end;
+        padding-bottom: 30px;
+    }
+
+    .course-banner-icon,
+    .course-banner-divider {
+        display: none;
+    }
+
+    .course-banner-content {
+        margin: 45px 10px 0;
+    }
+
+    .course-banner-content h1 {
+        font-size: 29px;
+    }
+
+    .course-banner-content p {
+        font-size: 13px;
+    }
+
+    .course-back-button {
+        top: 15px;
+        right: 15px;
+        padding: 11px 14px;
+        font-size: 12px;
+    }
+
+    .lessons-heading {
+        font-size: 23px;
+        margin-left: 5px;
+    }
+
+    .lessons-list {
+        padding: 0 3px;
+    }
+
+    .lesson-card {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .lesson-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 22px;
+    }
+
+    .lesson-info h3 {
+        font-size: 13px;
+    }
+
+    .lesson-info p {
+        font-size: 11px;
+    }
+
+    .lesson-start-button {
+        min-width: auto;
+        padding: 12px;
+        font-size: 0;
+        gap: 5px;
+    }
+
+    .lesson-start-button span {
+        font-size: 14px;
+    }
+}
+
+

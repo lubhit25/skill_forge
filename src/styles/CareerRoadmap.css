@@ -1,0 +1,374 @@
+
+.career-roadmap-page {
+  padding: 30px;
+  color: #ffffff;
+  min-height: 100vh;
+  background: #070B14;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+
+.roadmap-header {
+  margin-bottom: 30px;
+}
+
+.roadmap-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.roadmap-header p {
+  color: #9299AA;
+  font-size: 14px;
+}
+
+/* Career Selection */
+
+.career-selection {
+  background: #101827;
+  border: 1px solid #202B40;
+  border-radius: 14px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.section-label {
+  color: #A78BFA;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.career-selection h2 {
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.career-selection p {
+  color: #9299AA;
+  font-size: 13px;
+}
+
+.career-selection select {
+  background: #192338;
+  color: white;
+  border: 1px solid #39445C;
+  border-radius: 9px;
+  padding: 12px 16px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.career-selection select:focus {
+  border-color: #8957F5;
+}
+
+@media (max-width: 650px) {
+  .career-roadmap-page {
+    padding: 18px;
+  }
+
+  .career-selection {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .career-selection select {
+    width: 100%;
+  }
+}
+
+/* Roadmap Section */
+
+.roadmap-section {
+  margin-top: 35px;
+}
+
+.roadmap-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.roadmap-section-heading h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.roadmap-section-heading p {
+  color: #9299AA;
+  font-size: 13px;
+}
+
+.phase-count {
+  color: #A78BFA;
+  background: rgba(137, 87, 245, 0.12);
+  border: 1px solid rgba(137, 87, 245, 0.25);
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Timeline */
+
+.roadmap-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.roadmap-item {
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+
+/* Timeline Marker */
+
+.timeline-marker {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  border-radius: 50%;
+  background: #19152D;
+  border: 2px solid #8957F5;
+  color: #B9A2FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  position: relative;
+  z-index: 2;
+}
+
+.roadmap-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 43px;
+  height: calc(100% + 22px);
+  width: 2px;
+  background: #303047;
+}
+
+/* Roadmap Cards */
+
+.roadmap-card {
+  flex: 1;
+  background: #101827;
+  border: 1px solid #202B40;
+  border-radius: 13px;
+  padding: 22px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.roadmap-card:hover {
+  transform: translateY(-4px);
+  border-color: #8957F5;
+}
+
+.roadmap-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.phase-number {
+  color: #A78BFA;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.roadmap-card h3 {
+  font-size: 17px;
+  margin-top: 7px;
+  font-weight: 500;
+}
+
+.phase-description {
+  color: #9299AA;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+/* Status Labels */
+
+.roadmap-status {
+  font-size: 10px;
+  padding: 6px 11px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.roadmap-status.completed {
+  color: #4ADE80;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.roadmap-status.in-progress {
+  color: #C4A5FF;
+  background: rgba(137, 87, 245, 0.15);
+}
+
+.roadmap-status.upcoming {
+  color: #9CA3AF;
+  background: #252D3D;
+}
+
+/* Skill Tags */
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 17px;
+}
+
+.skill-tags span {
+  background: #192338;
+  border: 1px solid #293650;
+  color: #C5CADD;
+  font-size: 11px;
+  padding: 7px 12px;
+  border-radius: 7px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .roadmap-item {
+    gap: 12px;
+  }
+
+  .timeline-marker {
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+  }
+
+  .roadmap-item:not(:last-child)::after {
+    left: 17px;
+    top: 35px;
+  }
+
+  .roadmap-card {
+    padding: 16px;
+  }
+
+  .roadmap-card-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Career Overview */
+
+.roadmap-overview {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.overview-card {
+  background: #101827;
+  border: 1px solid #202B40;
+  border-radius: 13px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.25s ease;
+}
+
+.overview-card:hover {
+  transform: translateY(-4px);
+}
+
+.overview-card p {
+  color: #9299AA;
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.overview-card h2 {
+  color: #FFFFFF;
+  font-size: 23px;
+}
+
+.overview-icon {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+}
+
+.overview-icon.purple {
+  color: #B99AFF;
+  background: rgba(137, 87, 245, 0.15);
+}
+
+.overview-icon.green {
+  color: #4ADE80;
+  background: rgba(34, 197, 94, 0.13);
+}
+
+.overview-icon.blue {
+  color: #60A5FA;
+  background: rgba(59, 130, 246, 0.13);
+}
+
+.overview-icon.orange {
+  color: #FBBF24;
+  background: rgba(245, 158, 11, 0.13);
+}
+
+@media (max-width: 1000px) {
+  .roadmap-overview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .roadmap-overview {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Complete Phase Button */
+
+.complete-phase-btn {
+  margin-top: 18px;
+  padding: 10px 17px;
+  background: linear-gradient(135deg, #7048F5, #9847E8);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.complete-phase-btn:hover {
+  transform: translateY(-3px);
+}

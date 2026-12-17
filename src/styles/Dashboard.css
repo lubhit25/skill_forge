@@ -1,0 +1,527 @@
+
+/* MAIN DASHBOARD */
+
+.dashboard-container {
+  width: 100%;
+  color: #ffffff;
+}
+
+/* WELCOME */
+
+.welcome-section {
+  margin-bottom: 25px;
+}
+
+.welcome-section h1 {
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.welcome-section > p {
+  color: #9CAFD0;
+  font-size: 13px;
+}
+
+.dashboard-time {
+  color: #9CAFD0;
+  font-size: 13px;
+  margin-top: 17px;
+}
+
+/* MAIN GRID */
+
+.dashboard-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 312px;
+  gap: 28px;
+  align-items: start;
+}
+
+.dashboard-left {
+  min-width: 0;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  min-height: 105px;
+  background: #0E1729;
+  border: 1px solid #202E4D;
+  border-radius: 17px;
+  padding: 19px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.25s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #7048F5;
+}
+
+.stat-card h2 {
+  font-size: 27px;
+  margin-bottom: 5px;
+  white-space: nowrap;
+}
+
+.stat-card p {
+  font-size: 12px;
+  color: #AAB9D5;
+}
+
+.stat-icon {
+  min-width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+}
+
+.stat-icon.purple {
+  background: #27214C;
+  color: #A78BFA;
+}
+
+.stat-icon.cyan {
+  background: #123348;
+  color: #36D7E8;
+}
+
+.stat-icon.blue {
+  background: #142C4D;
+  color: #55A8FF;
+}
+
+.stat-icon.pink {
+  background: #29204C;
+  color: #C084FC;
+}
+
+/* SECTION HEADINGS */
+
+.continue-section {
+  margin-bottom: 28px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.section-heading h2,
+.recommendation-card > h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.section-heading p,
+.recommendation-subtitle {
+  font-size: 13px;
+  color: #AAB9D5;
+}
+
+.section-heading a,
+.recommendation-item a {
+  color: #A78BFA;
+  text-decoration: none;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* COURSE CARDS */
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.course-card {
+  background: #0E1729;
+  border: 1px solid #202E4D;
+  border-radius: 17px;
+  padding: 17px;
+  min-width: 0;
+  transition: 0.25s;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  border-color: #7048F5;
+}
+
+.course-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.course-top > span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #86A9E4;
+}
+
+.course-icon {
+  height: 51px;
+  width: 51px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+}
+
+.course-icon.react {
+  background: #102C40;
+  color: #43D5F5;
+}
+
+.course-icon.node {
+  background: #103A34;
+  color: #5AE6A3;
+}
+
+.course-icon.database {
+  background: #132E53;
+  color: #55A8FF;
+}
+
+.course-card h3 {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.course-description {
+  font-size: 11px;
+  color: #AAB9D5;
+  min-height: 28px;
+}
+
+.course-details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 22px;
+  margin-bottom: 11px;
+  font-size: 10px;
+  color: #9BB3D7;
+}
+
+.progress-track {
+  height: 7px;
+  background: #25334F;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #37CFE8, #7851FF);
+}
+
+.continue-button {
+  width: 100%;
+  border: none;
+  background: linear-gradient(100deg, #5546E8, #7950F5);
+  color: white;
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 17px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.continue-button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+}
+
+/* RECOMMENDATIONS */
+
+.recommendation-card {
+  background: #0E1729;
+  border: 1px solid #202E4D;
+  border-radius: 16px;
+  padding: 21px;
+}
+
+.recommendation-subtitle {
+  margin-bottom: 17px;
+}
+
+.recommendation-item {
+  border-top: 1px solid #202E4D;
+  padding-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.recommendation-icon {
+  width: 42px;
+  height: 42px;
+  background: #211F4C;
+  color: #A78BFA;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.recommendation-item > div:nth-child(2) {
+  flex: 1;
+}
+
+.recommendation-item h3 {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.recommendation-item p {
+  color: #AAB9D5;
+  font-size: 10px;
+}
+
+/* RIGHT SIDE */
+
+.dashboard-right {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.score-card,
+.goal-card,
+.streak-card {
+  background: #0E1729;
+  border: 1px solid #202E4D;
+  border-radius: 16px;
+  padding: 19px;
+}
+
+.right-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.right-card-heading h3 {
+  font-size: 13px;
+}
+
+.right-card-heading span {
+  color: #91A9CE;
+}
+
+/* SCORE CIRCLE */
+
+.score-circle {
+  width: 180px;
+  height: 180px;
+  margin: 17px auto 5px;
+  position: relative;
+}
+
+.score-circle svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.score-background,
+.score-progress {
+  fill: none;
+  stroke: url(#scoreGradient);
+  stroke-width: 12;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+.score-background {
+  fill: none;
+  stroke: #252B3A;
+  stroke-width: 12;
+}
+
+.score-progress {
+  stroke: url(#scoreGradient);
+  stroke-linecap: round;
+  stroke-dasharray: 452;
+  stroke-dashoffset: 98;
+}
+
+.score-number {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.score-number h2 {
+  font-size: 31px;
+}
+
+.score-number p {
+  color: #AAB9D5;
+  font-size: 11px;
+}
+
+.score-growth {
+  color: #2FE3BB;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  margin: 12px 0 4px;
+}
+
+/* GOAL */
+
+.goal-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 27px 0 16px;
+}
+
+.goal-info strong {
+  font-size: 25px;
+}
+
+.goal-info span {
+  color: #AAB9D5;
+  font-size: 11px;
+}
+
+.goal-info > span {
+  color: #A78BFA;
+}
+
+.goal-progress {
+  height: 100%;
+  width: 70%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #37CFE8, #7950F5);
+}
+
+.goal-message {
+  color: #AAB9D5;
+  font-size: 10px;
+  margin-top: 17px;
+}
+
+/* STREAK */
+
+.streak-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.streak-icon {
+  width: 44px;
+  height: 44px;
+  background: #302A37;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+}
+
+.streak-card h3 {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.streak-card p {
+  font-size: 10px;
+  color: #AAB9D5;
+}
+
+.streak-card p strong {
+  color: white;
+}
+
+/* FOOTER */
+
+.dashboard-footer {
+  display: flex;
+  justify-content: space-between;
+  color: #7186A9;
+  font-size: 10px;
+  margin-top: 28px;
+  padding-bottom: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+  .dashboard-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-right {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .score-circle {
+    width: 145px;
+    height: 145px;
+  }
+}
+
+@media (max-width: 850px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-right {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-card {
+    padding: 12px;
+  }
+
+  .stat-card h2 {
+    font-size: 21px;
+  }
+
+  .dashboard-footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

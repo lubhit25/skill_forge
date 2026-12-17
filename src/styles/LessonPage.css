@@ -1,0 +1,72 @@
+
+.lesson-page {
+    min-height: 100vh;
+    padding: 30px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.lesson-back-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7048F5, #9847E8);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.lesson-content-card {
+    background: #101a2d;
+    border: 1px solid rgba(139, 88, 255, 0.4);
+    border-radius: 18px;
+    padding: 35px;
+}
+
+.lesson-content-card h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.lesson-divider {
+    height: 2px;
+    background: linear-gradient(90deg, #7048F5, transparent);
+    margin-bottom: 25px;
+}
+
+.lesson-text {
+    color: #c5cce0;
+    font-size: 16px;
+    line-height: 1.9;
+    white-space: pre-wrap;
+    margin-bottom: 35px;
+}
+
+.complete-lesson-btn {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7048F5, #9847E8);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.complete-lesson-btn:hover,
+.lesson-back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(112, 72, 245, 0.3);
+}
+
+.complete-lesson-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.completion-message {
+    color: #a78bfa;
+    font-size: 14px;
+    margin-top: 18px;
+}

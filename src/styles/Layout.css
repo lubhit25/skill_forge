@@ -1,0 +1,16 @@
+
+.dashboard-layout {
+  min-height: 100vh;
+  background: #070B14;
+}
+
+.main-content {
+  margin-left: 250px;
+  min-height: 100vh;
+  color: white;
+}
+
+.page-content {
+  padding: 30px;
+  min-height: calc(100vh - 75px);
+}

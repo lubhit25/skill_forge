@@ -1,0 +1,267 @@
+
+/* LEARNING PAGE */
+
+.learning-page {
+  width: 100%;
+  color: white;
+}
+
+.learning-header {
+  margin-bottom: 30px;
+}
+
+.learning-header h1 {
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.learning-header p {
+  font-size: 13px;
+  color: #9CAFD0;
+}
+
+/* FILTERS */
+
+.learning-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.learning-filters button {
+  padding: 11px 20px;
+  border: 1px solid #202E4D;
+  background: #0E1729;
+  color: #AAB9D5;
+  border-radius: 9px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.learning-filters button:hover {
+  border-color: #7950F5;
+  color: white;
+}
+
+.learning-filters button.filter-active {
+  background: linear-gradient(100deg, #5546E8, #9847E8);
+  border-color: transparent;
+  color: white;
+  box-shadow: 0 4px 14px #7048F544;
+}
+
+/* COURSE LIST */
+
+.learning-course-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.learning-course-card {
+  width: 100%;
+  min-height: 122px;
+  background: #0E1729;
+  border: 1px solid #202E4D;
+  border-radius: 15px;
+  padding: 19px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: 0.25s;
+}
+
+.learning-course-card:hover {
+  border-color: #7950F5;
+  transform: translateY(-3px);
+}
+
+.learning-course-icon {
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 29px;
+}
+
+.learning-course-icon.java {
+  background: #30202D;
+  color: #FF6464;
+}
+
+.learning-course-icon.python {
+  background: #172B4D;
+  color: #4C9AFF;
+}
+
+.learning-course-icon.react {
+  background: #103345;
+  color: #38D5F5;
+}
+
+.learning-course-icon.html {
+  background: #35251F;
+  color: #FF873D;
+}
+
+.learning-course-icon.sql {
+  background: #172D50;
+  color: #5CA9FF;
+}
+
+/* COURSE INFORMATION */
+
+.learning-course-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.learning-category {
+  font-size: 10px;
+  color: #7796C7;
+  letter-spacing: 0.6px;
+}
+
+.learning-course-info h2 {
+  font-size: 17px;
+  margin: 5px 0;
+  font-weight: 600;
+}
+
+.learning-course-info > p {
+  font-size: 12px;
+  color: #AAB9D5;
+  margin-bottom: 11px;
+}
+
+.learning-progress-details {
+  display: flex;
+  justify-content: space-between;
+  max-width: 540px;
+  font-size: 10px;
+  color: #8DA6CC;
+  margin-bottom: 9px;
+}
+
+.learning-progress-details .completed-text {
+  color: #36DCA0;
+}
+
+/* PROGRESS BAR */
+
+.learning-progress-track {
+  width: 100%;
+  max-width: 540px;
+  height: 7px;
+  background: #25334F;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.learning-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #35CDE8, #7950F5);
+}
+
+/* COURSE ACTION */
+
+.learning-course-action {
+  min-width: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.learning-percentage {
+  color: #A78BFA;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.learning-action-button,
+.completed-button {
+  min-width: 120px;
+  padding: 12px 17px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.learning-action-button {
+  background: linear-gradient(100deg, #5546E8, #9847E8);
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.learning-action-button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+}
+
+.completed-button {
+  background: #12362E;
+  color: #35DCA0;
+  cursor: default;
+}
+
+.learning-empty {
+  padding: 40px;
+  text-align: center;
+  color: #AAB9D5;
+  background: #0E1729;
+  border: 1px solid #202E4D;
+  border-radius: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+  .learning-course-card {
+    flex-wrap: wrap;
+  }
+
+  .learning-course-info {
+    flex-basis: calc(100% - 85px);
+  }
+
+  .learning-course-action {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 80px;
+  }
+
+  .learning-progress-track {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .learning-header h1 {
+    font-size: 24px;
+  }
+
+  .learning-course-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .learning-filters {
+    gap: 7px;
+  }
+
+  .learning-filters button {
+    padding: 9px 12px;
+  }
+}
